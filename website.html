@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEIGHBOUR-LINK – Connecting neighbours to solve community problems through an innovative mobile application.">
+    <title>About Us | NEIGHBOUR-LINK</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* ===== HEADER ===== */
+        .hero {
+            background: linear-gradient(135deg, #4f6df5, #3a56d6);
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+            border-radius: 0 0 25px 25px;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            color: #ffde59;
+        }
+
+        .tagline {
+            margin-top: 15px;
+            max-width: 650px;
+            margin-inline: auto;
+            opacity: 0.95;
+        }
+
+        /* ===== SECTIONS ===== */
+        section {
+            margin: 70px 0;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            color: #3a56d6;
+            margin-bottom: 25px;
+        }
+
+        .about-section p {
+            max-width: 800px;
+            margin: 0 auto 15px;
+            text-align: center;
+            color: #555;
+            font-size: 1.05rem;
+        }
+
+        /* ===== TEAM ===== */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .team-member {
+            background: white;
+            padding: 25px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .team-member:hover {
+            transform: translateY(-6px);
+        }
+
+        .team-member img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 5px solid #f0f2ff;
+        }
+
+        .team-member h3 {
+            font-size: 1.3rem;
+            color: #3a56d6;
+        }
+
+        .role {
+            font-style: italic;
+            color: #777;
+            margin: 5px 0 10px;
+        }
+
+        /* ===== DOWNLOAD ===== */
+        .download-section {
+            background: white;
+            padding: 50px 20px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+        }
+
+        .download-section p {
+            max-width: 600px;
+            margin: 0 auto 25px;
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(135deg, #4f6df5, #3a56d6);
+            color: white;
+            padding: 18px 35px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .instructions {
+            margin-top: 25px;
+            text-align: left;
+            max-width: 500px;
+            margin-inline: auto;
+            color: #555;
+        }
+
+        .instructions li {
+            margin-bottom: 8px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+            border-top: 1px solid #eee;
+            color: #777;
+        }
+
+        footer a {
+            color: #3a56d6;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 600px) {
+            .logo {
+                font-size: 2rem;
+            }
+
+            section h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="container">
+        <div class="logo">
+            <i class="fas fa-users"></i>
+            <span>NEIGHBOUR-LINK</span>
+        </div>
+        <p class="tagline">
+            Revolutionizing the way neighbours connect to solve everyday community problems.
+        </p>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="about-section">
+        <h2>About Our Project</h2>
+        <p>
+            We are a passionate team of two developers who identified the need for stronger neighbourhood
+            connections and faster local problem-solving.
+        </p>
+        <p>
+            NEIGHBOUR-LINK is designed to help communities communicate, collaborate, and support one another
+            through a simple yet powerful mobile platform.
+        </p>
+        <p>
+            Our mission is to use technology to bring people closer, strengthen trust, and simplify daily
+            neighbourhood life.
+        </p>
+    </section>
+
+    <section class="team-section">
+        <h2>Our Team</h2>
+
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="Gaetan.jpeg" alt="Kengne Gaetan">
+                <h3>Kengne Gaetan</h3>
+                <p class="role">Scrum Master</p>
+                <p>Level 3 Computer Science Student – ICT University</p>
+            </div>
+
+            <div class="team-member">
+                <img src="Marie.jpeg" alt="Marie Michelle">
+                <h3>Marie Michelle</h3>
+                <p class="role">Product Owner</p>
+                <p>Level 3 Computer Science Student – ICT University</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="download-section">
+        <h2>Download NEIGHBOUR-LINK</h2>
+        <p>
+            Download the Android APK and start connecting with your neighbours today.
+        </p>
+
+        <a href="neighbour_link.apk" class="download-btn" download>
+            <i class="fas fa-download"></i>
+            Download Android APK
+        </a>
+
+        <ul class="instructions">
+            <li>Click the download button</li>
+            <li>Open the APK on your phone</li>
+            <li>Allow installation from unknown sources</li>
+            <li>Install and enjoy</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025 NEIGHBOUR-LINK. All rights reserved.</p>
+    <p>Contact: <a href="mailto:fkengnegaetan@gmail.com">fkengnegaetan@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
